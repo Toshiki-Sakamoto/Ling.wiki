@@ -1,1 +1,1 @@
-Welcome to the Ling wiki!
+試作プロジェクト！
